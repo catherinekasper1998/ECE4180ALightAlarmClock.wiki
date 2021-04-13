@@ -8,7 +8,7 @@ Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
 
 Project Due Date: Monday, May 3rd
 
-# Project Components
+## Project Components
 
 * Mbed
 * LED matrix/light ring
@@ -20,7 +20,7 @@ Project Due Date: Monday, May 3rd
 * breadboard
 * box
 
-# Features
+## Features
 
 * Set the local time
 * The alarm goes off at the specified time
