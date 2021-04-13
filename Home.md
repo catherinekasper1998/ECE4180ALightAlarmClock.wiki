@@ -1,4 +1,4 @@
-# Basic Team Info
+## Basic Team Info
 
 Team Members: Greyson and Reed Gore, Catherine Kasper, and Trevor Rich
 
