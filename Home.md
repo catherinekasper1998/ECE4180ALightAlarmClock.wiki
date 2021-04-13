@@ -1,0 +1,34 @@
+# Basic Team Info
+
+Team Members: Greyson and Reed Gore, Catherine Kasper, and Trevor Rich
+
+Project: A Light Alarm Clock
+
+Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
+
+Project Due Date: Monday, May 3rd
+
+# Project Components
+
+* Mbed
+* LED matrix/light ring
+* Power Supply (likely 5V)
+* Bluetooth (possibly wifi)
+* LCD
+* Speaker
+* 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
+* breadboard
+* box
+
+# Features
+
+* Set the local time
+* The alarm goes off at the specified time
+* LEDs go through sunrise effect in lead up to the alarm going off
+* LEDs can be set to specific colors
+* LEDs can be set to rainbow/disco mode
+* Snooze duration can be changed
+* Current time is displayed on the LED
+* Can use pushbutton interface to interact with the clock
+* Can use app/website to interact with the clock
+
