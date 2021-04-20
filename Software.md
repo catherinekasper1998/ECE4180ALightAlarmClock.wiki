@@ -33,7 +33,7 @@
 > > > * Current Mode: XXXXX (toggle through a list ???? sepecial page set to white for now)
 > > > * Back & Save
 
- - State Machine
+ - State Machine: variables amd image
  - Alarm Clock Code: Trevor wrote code for the alarm clock 
  - merge all code version and figure out what our branches are
 
