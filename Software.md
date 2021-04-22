@@ -1,8 +1,8 @@
 ## Our Branches
 
 Active Branches:
-* main
-* settingsPageActually (grace)
+* main (Travor)
+* settingsPageActually (Grace)
 * TogglingOffOfSettings
 
 Old Branches:
