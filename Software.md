@@ -11,20 +11,20 @@ Old Branches:
 
 ## List of Functions
 
-char* getCurrentMode()
-void updateCursor()
-void viewSettingsScreen()
-void changeSettingsScreen()
-void menuScreen()
-void homeScreen()
-void editVariable()
-void updatingAlarm()
-void updatingLocal()
-void updatingSnooze()
-void updatingSun()
-void updatingMode()
-void selection()
-int main()
+* char* getCurrentMode()
+* void updateCursor()
+* void viewSettingsScreen()
+* void changeSettingsScreen()
+* void menuScreen()
+* void homeScreen()
+* void editVariable()
+* void updatingAlarm()
+* void updatingLocal()
+* void updatingSnooze()
+* void updatingSun()
+* void updatingMode()
+* void selection()
+* int main()
 
 Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 
