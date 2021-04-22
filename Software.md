@@ -1,3 +1,13 @@
+## Our Branches
+
+Active Branches:
+* main
+* settingsPageActually (grace)
+* TogglingOffOfSettings
+
+Old Branches:
+
+
 ## To do:
 
  - User interface should include the following:
