@@ -8,6 +8,10 @@ Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
 
 Project Due Date: Monday, May 3rd
 
+## Project Desciption
+
+TO DO
+
 ## Project Components
 
 * Mbed
