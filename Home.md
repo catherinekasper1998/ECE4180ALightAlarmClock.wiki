@@ -33,8 +33,13 @@ Project Due Date: Monday, May 3rd
 * Can use app/website to interact with the clock
 
 
-## Software Page Includes:
+## Software Page Includes
 
+* Our Branches
+* List of Functions
+* To-Do List
+* Page Layouts
+* Bluetooth Navigation
 
-## Hardware Page Includes:
+## Hardware Page Includes
 
