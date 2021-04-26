@@ -32,3 +32,9 @@ Project Due Date: Monday, May 3rd
 * Can use pushbutton interface to interact with the clock
 * Can use app/website to interact with the clock
 
+
+## Software Page Includes:
+
+
+## Hardware Page Includes:
+
