@@ -60,7 +60,7 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 > * Current Mode: XXXXX
 > * Back
 
-> Change Settings Warning Page:
+> Change Settings Warning Page: SKIPPED
 > "to edit the values, select enter and use the up to increase the value, down to decrease the value, left and right to switch between hrs minutes"
 > * OKAY
 
