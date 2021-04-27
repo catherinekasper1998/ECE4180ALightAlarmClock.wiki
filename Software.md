@@ -34,9 +34,14 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 
  - User interface controls 
 > * Need to update local and alarm time properly
- - State Machine: variables amd image
+ - State Machine: variables and image
  - Alarm Clock Code: Trevor wrote code for the alarm clock 
  - merge all code version and figure out what our branches are
+ - Alarm Sounds - trevor
+ - State Machine Basic Flow - grace
+> * Sleep Alarm and Time stuff - trevor
+ - 
+
 
 
 ## Page Layouts
