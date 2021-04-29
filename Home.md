@@ -40,7 +40,7 @@ TO DO
 ## Software Page Includes
 
 * Our Branches
-* List of Functions
+* List of Functions & Threads
 * To-Do List
 * Page Layouts
 * Bluetooth Navigation
