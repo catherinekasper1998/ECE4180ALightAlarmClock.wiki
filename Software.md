@@ -81,6 +81,16 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 ## Bluetooth Navigation
 
 TO DO: Make a table Bluetooth Control, Button Control, Logical Navigation on Screen
+Using the Bluefruit Connect App found here, https://learn.adafruit.com/bluefruit-le-connect. Users can use the Control Pad to navigate through settings and make changes.
+
+![Bluetooth Controller](https://user-images.githubusercontent.com/72053995/116593685-5a442e80-a8ef-11eb-9c83-a07169329832.PNG)
+An image of the Control Pad.
+
+Controls are as follows.
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 Up Arrow: Up
