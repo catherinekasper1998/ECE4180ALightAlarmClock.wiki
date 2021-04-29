@@ -103,9 +103,9 @@ The following functions are associated with the main function's thread.
 
 ## Bluetooth Navigation
 
-**Using the Control Pad**
-
 Using the Bluefruit Connect App found here, https://learn.adafruit.com/bluefruit-le-connect, users can access the Control Pad to navigate through settings and make changes. 
+
+**Using the Control Pad**
 
 <img src="https://user-images.githubusercontent.com/72053995/116593685-5a442e80-a8ef-11eb-9c83-a07169329832.PNG" width="450">
 
