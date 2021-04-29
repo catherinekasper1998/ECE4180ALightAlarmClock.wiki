@@ -22,11 +22,11 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 
 | MBED  | TI TPA2005D1 Class D Audio Amp | Speaker |
 | ------------- | ------------- | ------------- |
-| gnd | pwr - | |
-| Vout | pwr + | |
 | p21 | in + |  |
 | | out + | + |
 | | out - | - |
+| gnd | pwr - | |
+| Vout | pwr + | |
 
 | MBED  | Push Button |
 | ------------- | ------------- |
