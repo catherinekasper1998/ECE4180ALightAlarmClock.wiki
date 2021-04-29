@@ -11,7 +11,7 @@ Old Branches:
 
 ## List of Functions
 
-*** char* getCurrentMode()**
+* **char* getCurrentMode()**
     * Returns the current mode in the form of a char*. Modes include: SLEEP, COLOR_WHEEL, RAINBOW, LIGHT_ON, and LIGHT_OFF.
 * void updateCursor()
     * Updates the location of the cursor based on which page the user is on and where the cursor currently is then draws it in the new location erasing the old.
