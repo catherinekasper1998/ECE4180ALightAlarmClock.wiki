@@ -132,8 +132,7 @@ _An image of the Color Picker._
 Use the color wheel and slider to select your desired color. Then press "Send Selected Color" to display this color on the Alarm Clock's LEDs.
 
 Technical notes:
-* Press Send to send the chosen color's red, green, and blue values to Bluefruit via UART in the following format:
-    `[ ‘!’ ] [ ‘C’ ] [ byte r ] [ byte g ] [ byte b ]`
+Press Send to send the chosen color's red, green, and blue values to Bluefruit via UART in the following format: `[ ‘!’ ] [ ‘C’ ] [ byte r ] [ byte g ] [ byte b ]`
 
 
 
