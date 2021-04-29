@@ -10,10 +10,20 @@ Old Branches:
 
 
 
-## List of Functions
+## List of Functions & Threads
+
+The following functions are associated with the led_states() function's thread.
+* `void led_states()`
+    * Updates the LED Ring values for the appropriate mode. Modes include: SLEEP, COLOR_WHEEL, RAINBOW, LIGHT_ON, and LIGHT_OFF.
+
+The following functions are associated with the main function's thread.
 
 * `char* getCurrentMode()`
     * Returns the current mode in the form of a char*. Modes include: SLEEP, COLOR_WHEEL, RAINBOW, LIGHT_ON, and LIGHT_OFF.
+* `char* getCurrentColorWheel()`
+    * Returns the current color wheel value in the form of a char*. Colors include: RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE, PINK, and BT CW (BT CW = BlueTooth Color Wheel).
+* `void getCurrentColorWheel()`
+    * Updates the value of the Color Wheels Color Based on the user's selection. Colors include: RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE, PINK, and BT CW (BT CW = BlueTooth Color Wheel).
 * `void updateCursor()`
     * Updates the location of the cursor based on which page the user is on and where the cursor currently is then draws it in the new location erasing the old.
 * `void viewSettingsScreen()`
@@ -27,35 +37,30 @@ Old Branches:
 * void editVariable()
     * DOES NOTHING FOR TESTING
 * `void updatingAlarm()`
-    * Function called when user is on the change settings screen and has called to change the alarm time. Bluetooth controller is used to have the user input hour, minute, and am/pm. It is then saved and set as the time for the alarm to go off.
+    * Function called when user is on the change settings screen and has called to change the alarm time. Bluetooth controller or Push Buttons are used to have the user input hour, minute, and am/pm. It is then saved and set as the time for the alarm to go off.
 * `void updatingLocal()`
-    * Function called when user is on the change settings screen and has called to change the local time. Bluetooth controller is used to have the user input hour, minute, and am/pm. It is then saved and set as the local time.
+    * Function called when user is on the change settings screen and has called to change the local time. Bluetooth controller or Push Buttons are used to have the user input hour, minute, and am/pm. It is then saved and set as the local time.
 * `void updatingSnooze()`
-    * Function called when user is on the change settings screen and has called to change the snooze time. Bluetooth controller is used to have the user input a time in minutes for the  snooze duration to last.
+    * Function called when user is on the change settings screen and has called to change the snooze time. Bluetooth controller or Push Buttons are used to have the user input a time in minutes for the  snooze duration to last.
 * `void updatingSun()`
-    * Function called when user is on the change settings screen and has called to change the sunset/sunrise time. Bluetooth controller is used to have the user input a time in minutes for the sunset/sunrise duration to last.
+    * Function called when user is on the change settings screen and has called to change the sunset/sunrise time. Bluetooth controller or Push Buttons are used to have the user input a time in minutes for the sunset/sunrise duration to last.
 * `void updatingMode()`
-    * Function called when user is on the change settings screen and has called to change the mode. Bluetooth controller is used to have the user cycle through the available modes.
+    * Function called when user is on the change settings screen and has called to change the mode. Bluetooth controller or Push Buttons are used to have the user cycle through the available modes.
+* `void updatingColorWheelColor()`
+    * Function called when user is on the change settings screen and has called to change the color wheel color (CW Color). Bluetooth controller or Push Buttons are used to have the user cycle through the available color values.
 * `void selection()`
     * Called when user presses '1' on the Bluetooth controller. Takes action depending on the cursor selection.
 * `int main()`
     * FILL IN LATER
 
-Thoughts? Make 1 .h file with all the helper functions to make this all clear?
-
-
 
 ## To do:
 
- - User interface controls 
-> * Need to update local and alarm time properly
- - State Machine: variables and image
  - Alarm Clock Code: Trevor wrote code for the alarm clock 
- - merge all code version and figure out what our branches are
- - Alarm Sounds - trevor
+ - Merge All Code
+ - Alarm Sounds - Trevor has the code written for this
  - State Machine Basic Flow - grace
 > * Sleep Alarm and Time stuff - trevor
- - 
 
 
 
