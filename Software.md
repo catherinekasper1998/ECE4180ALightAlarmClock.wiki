@@ -12,20 +12,33 @@ Old Branches:
 ## List of Functions
 
 * char* getCurrentMode()
-    * fdafds
+    * Returns the current mode in the form of a char*. Modes include: SLEEP, COLOR_WHEEL, RAINBOW, LIGHT_ON, and LIGHT_OFF.
 * void updateCursor()
+    * Updates the location of the cursor based on which page the user is on and where the cursor currently is then draws it in the new location erasing the old.
 * void viewSettingsScreen()
+    * Displays the current settings to the user when this page is accessed.
 * void changeSettingsScreen()
+    * Allows the user to change settings. Settings include: Alarm time, local time, snooze duration, sunset/sunrise duration, and the mode. 
 * void menuScreen()
+    * Displays a page that allows the user to access the view settings page or change settings page. User can also return to the home screen.
 * void homeScreen()
+    * Displays a page which contains the current alarm time, local time, current mode, and an option to go to the menu screen.
 * void editVariable()
+    * DOES NOTHING FOR TESTING
 * void updatingAlarm()
+    * Function called when user is on the change settings screen and has called to change the alarm time. Bluetooth controller is used to have the user input hour, minute, and am/pm. It is then saved and set as the time for the alarm to go off.
 * void updatingLocal()
+    * Function called when user is on the change settings screen and has called to change the local time. Bluetooth controller is used to have the user input hour, minute, and am/pm. It is then saved and set as the local time.
 * void updatingSnooze()
+    * Function called when user is on the change settings screen and has called to change the local time. Bluetooth controller is used to have the user input a time in minutes for the  snooze duration to last.
 * void updatingSun()
+    * Function called when user is on the change settings screen and has called to change the local time. Bluetooth controller is used to have the user input a time in minutes for the  snooze duration to last.
 * void updatingMode()
+    * 
 * void selection()
+    * 
 * int main()
+    * FILL IN LATER
 
 Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 
