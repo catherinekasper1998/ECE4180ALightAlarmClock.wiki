@@ -7,7 +7,7 @@ Active Branches:
 
 Old Branches:
 * TogglingOffOfSettings (Deleted)
-* settingsPages (Old)
+* settingsPages (Deleted)
 
 
 ## List of Functions & Threads
