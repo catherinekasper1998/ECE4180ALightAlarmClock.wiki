@@ -82,6 +82,7 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 
 TO DO: Make a table Bluetooth Control, Button Control, Logical Navigation on Screen
 
+
 Up Arrow: Up
 Down Arrow: Down
 Left Arrow: Left
