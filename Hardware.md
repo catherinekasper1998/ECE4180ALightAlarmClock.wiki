@@ -4,14 +4,29 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 
 ## Pin Layout
 
-Serial blue(p28,p27);
-
+| MBED  | Adafruit Bluefruit LE |
+| ------------- | ------------- |
+| no connection | RTS |
+| gnd | CTS |
+| p27 | TXO |
+| p28 | RXI |
+| Vu | Vin |
 
 | MBED  | uLCD_4DGL |
 | ------------- | ------------- |
 | p9 | tx |
 | p10 | rx |
 | p11 | reset |
+| gnd | gnd |
+| Vu | 5V |
+
+| MBED  | TI TPA2005D1 Class D Audio Amp | Speaker |
+| ------------- | ------------- | ------------- |
+| gnd | pwr - | |
+| Vout | pwr + | |
+| p21 | in + |  |
+| | out + | + |
+| | out - | - |
 
 | MBED  | Push Button |
 | ------------- | ------------- |
@@ -24,13 +39,5 @@ Serial blue(p28,p27);
 | p20 | centerPB |
 
 
-
-| MBED  | TI TPA2005D1 Class D Audio Amp | Speaker |
-| ------------- | ------------- | ------------- |
-| gnd | pwr - | |
-| Vout | pwr + | |
-| p21 | in + |  |
-| | out + | + |
-| | out - | - |
 
 ## Images of Hardware Set Up
