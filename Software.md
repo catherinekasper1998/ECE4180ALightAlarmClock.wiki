@@ -87,10 +87,13 @@ Using the Bluefruit Connect App found here, https://learn.adafruit.com/bluefruit
 An image of the Control Pad.
 
 Controls are as follows.
-| First Header  | Second Header |
+| User Input  | Action Performed |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Up Arrow  | Moves Cursor Up |
+| Down Arrow  | Moves Cursor Down |
+| Left Arrow  | Moves Cursor Left |
+| Right Arrow  | Moves Cursor Right |
+| 1 Button  | Selects or Confirms Action |
 
 
 Up Arrow: Up
