@@ -103,7 +103,7 @@ The following functions are associated with the main function's thread.
 
 ## Bluetooth Navigation
 
-TO DO: Make a table Bluetooth Control, Button Control, Logical Navigation on Screen
+**Using the Control Pad**
 
 Using the Bluefruit Connect App found here, https://learn.adafruit.com/bluefruit-le-connect, users can access the Control Pad to navigate through settings and make changes. 
 
@@ -119,6 +119,21 @@ Controls are as follows.
 | Left Arrow  | Moves Cursor Left |
 | Right Arrow  | Moves Cursor Right |
 | 1 Button  | Selects or Confirms Action |
+
+
+**Using the Color Picker**
+
+Setting the Color Wheel Color
+
+<img src="https://user-images.githubusercontent.com/44876776/116626466-43b2cd00-a919-11eb-84e1-549f69b6aa27.PNG" width="450">
+
+_An image of the Color Picker._
+
+Use the color wheel and slider to select your desired color. Then press "Send Selected Color" to display this color on the Alarm Clock's LEDs.
+
+Technical notes:
+* Press Send to send the chosen color's red, green, and blue values to Bluefruit via UART in the following format:
+    `[ ‘!’ ] [ ‘C’ ] [ byte r ] [ byte g ] [ byte b ]`
 
 
 
