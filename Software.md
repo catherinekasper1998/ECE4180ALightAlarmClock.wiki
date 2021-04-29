@@ -85,6 +85,7 @@ TO DO: Make a table Bluetooth Control, Button Control, Logical Navigation on Scr
 Using the Bluefruit Connect App found here, https://learn.adafruit.com/bluefruit-le-connect. Users can use the Control Pad to navigate through settings and make changes.
 
 ![Bluetooth Controller](https://user-images.githubusercontent.com/72053995/116593685-5a442e80-a8ef-11eb-9c83-a07169329832.PNG =250x250)
+<img src="https://user-images.githubusercontent.com/72053995/116593685-5a442e80-a8ef-11eb-9c83-a07169329832.PNG" width="100">
 _An image of the Control Pad._
 
 Controls are as follows.
