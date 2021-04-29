@@ -34,8 +34,6 @@ The following functions are associated with the main function's thread.
     * Displays a page that allows the user to access the view settings page or change settings page. User can also return to the home screen.
 * `void homeScreen()`
     * Displays a page which contains the current alarm time, local time, current mode, and an option to go to the menu screen.
-* void editVariable()
-    * DOES NOTHING FOR TESTING
 * `void updatingAlarm()`
     * Function called when user is on the change settings screen and has called to change the alarm time. Bluetooth controller or Push Buttons are used to have the user input hour, minute, and am/pm. It is then saved and set as the time for the alarm to go off.
 * `void updatingLocal()`
