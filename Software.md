@@ -12,6 +12,7 @@ Old Branches:
 ## List of Functions
 
 * char* getCurrentMode()
+    * fdafds
 * void updateCursor()
 * void viewSettingsScreen()
 * void changeSettingsScreen()
