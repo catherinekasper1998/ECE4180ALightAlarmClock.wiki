@@ -63,6 +63,8 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 > * Local Time: XX:XX XX
 > * Sunrise/Sunset Time: XX:XX XX
 > * Current Mode: XXXXX
+> * CW Color: XXXX 
+> > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
 > * Back
 
 > Change Settings Warning Page: SKIPPED
@@ -74,7 +76,8 @@ Thoughts? Make 1 .h file with all the helper functions to make this all clear?
 > * Snooze Time: XX:XX XX
 > * Local Time: XX:XX XX
 > * Sunrise/Sunset Time: XX:XX XX
-> * Current Mode: XXXXX (toggle through a list ???? sepecial page set to white for now)
+> * Current Mode: XXXXX
+> > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
 > * Back & Save
 
 
