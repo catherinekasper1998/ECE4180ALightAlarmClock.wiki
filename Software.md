@@ -4,6 +4,7 @@ Active Branches:
 * main (Travor)
 * settingsPageActually (Grace)
 * TogglingOffOfSettings
+* mergeTrevorAndGraceThursday (Grace and Trevor)
 
 Old Branches:
 
