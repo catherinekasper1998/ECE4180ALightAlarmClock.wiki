@@ -6,7 +6,7 @@ Active Branches:
 * mergeTrevorAndGraceThursday (Grace and Trevor)
 
 Old Branches:
-* TogglingOffOfSettings (Old)
+* TogglingOffOfSettings (Deleted)
 
 
 ## List of Functions & Threads
