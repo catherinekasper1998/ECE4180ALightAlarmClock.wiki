@@ -2,7 +2,7 @@
 
 Team Members: Greyson and Reed Gore, Catherine Kasper, and Trevor Rich
 
-Project: A Light Alarm Clock
+Project: Sun Rise Alarm Clock
 
 Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
 
@@ -10,7 +10,7 @@ Project Due Date: Monday, May 3rd
 
 ## Project Desciption
 
-TO DO
+This project is a sun rise alarm that slowly wakes the user up with a RGB LED that mimics a sunrise.
 
 ## Project Components
 
