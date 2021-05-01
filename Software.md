@@ -119,13 +119,13 @@ The following functions are associated with the main function's thread.
 
 ## Diagrams for Updating Values
 
-> Change Settings Page
+Change Settings Page
 <img src="https://user-images.githubusercontent.com/44876776/116794550-ba77d380-aa9b-11eb-8d59-c74fae55875c.png" width="900">
 
-> Change Color
+Change Color
 <img src="https://user-images.githubusercontent.com/44876776/116794678-d7f96d00-aa9c-11eb-9408-ced1f39151e2.png" width="450">
 
->Change Mode
+Change Mode
 <img src="https://user-images.githubusercontent.com/44876776/116794772-b5b41f00-aa9d-11eb-9c27-7297a4a7190e.png" width="450">
 
 ## Bluetooth Navigation
