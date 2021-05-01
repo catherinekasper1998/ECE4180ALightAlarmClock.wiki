@@ -2,6 +2,14 @@
 
 a parts list, schematic, source code, photos, and videos. The web page should explain the project idea, provide instructions, code, and hardware setups so that anyone could recreate your project along with photos and videos along with all team member names. Documentation is a bit more critical this term since I can’t see your project this term!
 
+## Parts List
+1. MBED
+2. Speaker
+3. LED
+4. Bluetooth Module
+5. Neopixel 12 pixel RGB LED Ring 
+
+
 ## Pin Layout
 
 | MBED  | Adafruit Bluefruit LE |
