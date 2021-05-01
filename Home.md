@@ -47,3 +47,7 @@ TO DO
 
 ## Hardware Page Includes
 
+* Pin layouts
+* Pictures of Hardware
+* LED RGB 32x16 Matrix
+
