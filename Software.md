@@ -24,7 +24,14 @@ The following functions are associated with the led_states() function's thread.
 * `void lightColorWheel()`
     * User selected color will be displayed. If Bluetooth is selected, a color inputted through the user's device will be shown.
 
+The following function is associated with the playAlarmSound() function's thread.
 
+* `void playAlarmSound()`
+    * Will do a simple repeating alarm sound. Thread terminated by user inputting 'sleep'.
+
+The following function is associated with the startSunrise() function's thread.
+* `void startSunrise()`
+    * For the duration of SUNRISE_AND_SUNSET_DURATION_MIN the LEDs will being as a low red for the first third, a brighter orange until two-thirds the duration, and finally a bright white until the alarm is sounded. 
 
 The following functions are associated with the main function's thread.
 
