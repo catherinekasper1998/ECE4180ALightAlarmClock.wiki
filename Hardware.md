@@ -45,6 +45,25 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | 5V (outside power) | Power |
 | GND | GND |
 
+| MBED  | RGB LED 32x16 Matrix |
+| ------------- | ------------- |
+| p5 | G1 (Green Upper Half) |
+| p6 | R1 (Red Upper Half) |
+| p7 | B1 (Blue Upper Half) |
+| p8 | G2 (Green Lower Half) |
+| p9 | R2 (Red Lower Half) |
+| p10 | B2 (Blue Lower Half) |
+| p24 | A (Row Address) |
+| p25 | B (Row Address) |
+| p26 | C (Row Address) |
+| GND | D (only 32x32 matrix)|
+| p22 | LAT (Data Latch) |
+| p11 | CLK (Data Clock) |
+| p23 | OE (Output Enable) |
+| GND | GND |
+| GND | GND |
+| GND | GND |
+
 
 
 
