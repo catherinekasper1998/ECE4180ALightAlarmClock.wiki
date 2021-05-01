@@ -8,6 +8,10 @@ Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
 
 Project Due Date: Monday, May 3rd
 
+<img src="https://user-images.githubusercontent.com/44876776/116793351-54d41900-aa94-11eb-8442-b8c562bd112a.png" width="450">
+
+Gant Schedule for Project
+
 ## Project Description
 
 This project is a sun rise alarm clock that slowly wakes the user up prior to a set alarm time using a RGB LED ring that mimics a sunrise. Research has shown that waking up to warm light leads to a more energized morning and easier wake up. The alarm clock also includes a Bluetooth color control wheel, custom sunrise duration, and a LED rainbow mode. 
