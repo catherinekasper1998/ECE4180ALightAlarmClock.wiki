@@ -11,7 +11,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 * Speaker
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
 * breadboard
-* box 
+* 3D-printed box
 
 
 ## Pin Layout
