@@ -38,7 +38,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | p19 | rightPB |
 | p20 | centerPB |
 
-#**LED Ring**
+## **LED Ring**
 
 ![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
 | MBED  | RGB LED Ring |
@@ -48,7 +48,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | 5V (outside power) | Power |
 | GND | GND |
 
-#**LED Matrix**
+## **LED Matrix**
 
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
