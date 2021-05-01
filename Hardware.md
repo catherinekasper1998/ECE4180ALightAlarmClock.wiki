@@ -38,19 +38,12 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | p19 | rightPB |
 | p20 | centerPB |
 
-## **LED Ring**
-
-![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
 | MBED  | RGB LED Ring |
 | ------------- | ------------- |
 | p13 | Data In |
 | - | Data Out |
 | 5V (outside power) | Power |
 | GND | GND |
-
-## **LED Matrix**
-
-![image](https://user-images.githubusercontent.com/82473050/116791155-6e6e6400-aa86-11eb-926a-2a55bffe2282.png)
 
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
@@ -71,9 +64,18 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | GND | GND |
 | GND | GND |
 
-![image](https://user-images.githubusercontent.com/82473050/116791019-a032fb00-aa85-11eb-8c6c-67fc41d7034d.png)
+
 
 
 
 
 ## Images of Hardware Set Up
+
+## **LED Ring**
+
+![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
+
+## **LED Matrix**
+
+![image](https://user-images.githubusercontent.com/82473050/116791155-6e6e6400-aa86-11eb-926a-2a55bffe2282.png)
+![image](https://user-images.githubusercontent.com/82473050/116791019-a032fb00-aa85-11eb-8c6c-67fc41d7034d.png)
