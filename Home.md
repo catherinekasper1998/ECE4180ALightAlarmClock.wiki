@@ -49,5 +49,5 @@ TO DO
 
 * Pin layouts
 * Pictures of Hardware
-* LED RGB 32x16 Matrix
+* Pictures of Setup
 
