@@ -38,6 +38,14 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | p19 | rightPB |
 | p20 | centerPB |
 
+| MBED  | RGB LED Ring |
+| ------------- | ------------- |
+| p13 | Data In |
+| - | Data Out |
+| 5V (outside power) | Power |
+| GND | GND |
+
+
 
 
 ## Images of Hardware Set Up
