@@ -10,7 +10,7 @@ Project Due Date: Monday, May 3rd
 
 ## Project Desciption
 
-This project is a sun rise alarm that slowly wakes the user up with a RGB LED that mimics a sunrise.
+This project is a sun rise alarm clock that slowly wakes the user up using a RGB LED ring that mimics a sunrise. Research has shown that waking up to warm light leads to a more energized morning and easier wake up.
 
 ## Project Components
 
