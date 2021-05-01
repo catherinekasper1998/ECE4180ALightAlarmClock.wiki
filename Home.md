@@ -22,10 +22,10 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * LED RGB ring with 12 LEDs
 * 2 Power Supplies both 5V
 * Adafruit Bluetooth LE UART (and Adafruit Bluetooth App)
-* LCD
+* uLCD_4DGL Screen
 * Speaker
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
-* breadboard
+* A breadboard
 * 3D-printed box
 
 ## Features
@@ -34,16 +34,17 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * The alarm goes off at the specified time
 * LEDs go through sunrise effect in lead up to the alarm going off
 * LEDs can be set to specific colors
-* LEDs can be set to rainbow/disco mode
+* LEDs can be set to rainbow mode
 * Snooze duration can be changed
 * Current time is displayed on the LED
 * Can use pushbutton interface to interact with the clock
-* Can use app/website to interact with the clock
+* Can use the bluetooth app to interact with the clock
 
 
 ## Software Page Includes
 
 * Our Branches
+* Libraries To Import
 * List of Functions & Threads
 * To-Do List
 * Page Layouts
