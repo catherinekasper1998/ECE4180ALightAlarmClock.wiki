@@ -95,6 +95,7 @@ The following functions are associated with the main function's thread.
 > * Local Time: XX:XX XX
 > * Sunrise/Sunset Time: XX:XX XX
 > * Current Mode: XXXXX
+> * CW Color: XXXX 
 > > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
 > * Back & Save
 
