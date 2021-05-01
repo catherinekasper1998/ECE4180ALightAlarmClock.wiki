@@ -14,7 +14,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 * 3D-printed box
 
 ![image](https://user-images.githubusercontent.com/82473050/116794801-e85e1780-aa9d-11eb-9fc4-f1bb8f0be699.png)
-
+_Hardware Connections Diagram_
 
 ## Pin Layout
 
@@ -88,6 +88,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 ## **LED Ring**
 
 ![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
+_NeoPixel Ring - 12 x 5050 RGB LED with Integrated Drivers_ 
 
 ## **LED Matrix**
 
