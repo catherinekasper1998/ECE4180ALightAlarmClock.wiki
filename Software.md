@@ -136,6 +136,8 @@ Controls are as follows.
 | Right Arrow  | Moves Cursor Right |
 | 1 Button  | Selects or Confirms Action |
 
+Technical notes:
+Inputs sent to Bluefruit via UART in the following format: `[ ‘!’ ] [ ‘B’ ] [ buttonNumber ] [ push/pull ]`
 
 **Using the Color Picker**
 
