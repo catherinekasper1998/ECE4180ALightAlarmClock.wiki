@@ -78,14 +78,6 @@ The following functions are associated with the main function's thread.
     * Sets initial values for the uLCD and pushbuttons. Starts the LED state thread. Begins and infinite while loop to take in user input and call proper functions, update the local time on the home page, and being the sunrise or alarm when needed.
 
 
-## To do:
-
- - Alarm Clock Code: Trevor wrote code for the alarm clock 
- - Merge All Code
- - Alarm Sounds - Trevor has the code written for this
- - State Machine Basic Flow - grace
-> * Sleep Alarm and Time stuff - trevor
-
 
 
 ## Page Layouts
