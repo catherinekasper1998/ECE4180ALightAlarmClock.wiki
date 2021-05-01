@@ -8,7 +8,7 @@ Regular Meeting Times: Tuesdays and Thursdays at 1pm in the Hive
 
 Project Due Date: Monday, May 3rd
 
-<img src="https://user-images.githubusercontent.com/44876776/116793351-54d41900-aa94-11eb-8442-b8c562bd112a.png" width="450">
+<img src="https://user-images.githubusercontent.com/44876776/116793351-54d41900-aa94-11eb-8442-b8c562bd112a.png" width="900">
 
 Gant Schedule for Project
 
