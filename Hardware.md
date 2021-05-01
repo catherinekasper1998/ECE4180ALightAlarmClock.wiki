@@ -45,7 +45,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | 5V (outside power) | Power |
 | GND | GND |
 
-
+![](![image](https://user-images.githubusercontent.com/82473050/116790219-2567e100-aa81-11eb-9d40-9cdae763d8a9.png))
 
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
