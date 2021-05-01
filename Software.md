@@ -135,6 +135,8 @@ Controls are as follows.
 | Left Arrow  | Moves Cursor Left |
 | Right Arrow  | Moves Cursor Right |
 | 1 Button  | Selects or Confirms Action |
+| 2 Button  | Sleep |
+| 3 Button  | Snooze |
 
 Technical notes:
 Inputs sent to Bluefruit via UART in the following format: `[ ‘!’ ] [ ‘B’ ] [ buttonNumber ] [ push/pull ]`
