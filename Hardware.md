@@ -50,6 +50,8 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 
 ## **LED Matrix**
 
+![image](https://user-images.githubusercontent.com/82473050/116791155-6e6e6400-aa86-11eb-926a-2a55bffe2282.png)
+
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
 | p5 | G1 (Green Upper Half) |
