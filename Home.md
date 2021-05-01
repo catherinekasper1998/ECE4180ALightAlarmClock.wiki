@@ -51,7 +51,7 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 
 ## Hardware Page Includes
 
-* Pin layouts
+* Pin Layouts
 * Pictures of Hardware
-* Pictures of Setup
+* Pictures and Videos of Setup
 
