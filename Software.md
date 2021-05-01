@@ -15,6 +15,16 @@ Old Branches:
 The following functions are associated with the led_states() function's thread.
 * `void led_states()`
     * Updates the LED Ring values for the appropriate mode. Modes include: SLEEP, COLOR_WHEEL, RAINBOW, LIGHT_ON, and LIGHT_OFF.
+* `void lightOn()`
+    * Turns the light on at full power, full RGB produces bright white light.
+* `void lightOff()`
+    * Turns the led off by setting RGB to 0.
+* `void lightRainbow()`
+    * Using rainbow code from library to produce a rainbow effect on the LED.
+* `void lightColorWheel()`
+    * User selected color will be displayed. If Bluetooth is selected, a color inputted through the user's device will be shown.
+
+
 
 The following functions are associated with the main function's thread.
 
@@ -49,7 +59,7 @@ The following functions are associated with the main function's thread.
 * `void selection()`
     * Called when user presses '1' on the Bluetooth controller. Takes action depending on the cursor selection.
 * `int main()`
-    * FILL IN LATER
+    * Sets initial values for the uLCD and pushbuttons. Starts the LED state thread. Begins and infinite while loop to take in user input and call proper functions, update the local time on the home page, and being the sunrise or alarm when needed.
 
 
 ## To do:
