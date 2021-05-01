@@ -120,7 +120,7 @@ The following functions are associated with the main function's thread.
 ## Diagrams for Updating Values
 
 > Change Settings Page
-<img src="https://user-images.githubusercontent.com/44876776/116794550-ba77d380-aa9b-11eb-8d59-c74fae55875c.png" width="450">
+<img src="https://user-images.githubusercontent.com/44876776/116794550-ba77d380-aa9b-11eb-8d59-c74fae55875c.png" width="900">
 
 > Change Color
 <img src="https://user-images.githubusercontent.com/44876776/116794678-d7f96d00-aa9c-11eb-9408-ced1f39151e2.png" width="450">
