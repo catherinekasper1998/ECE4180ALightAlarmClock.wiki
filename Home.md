@@ -41,18 +41,18 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * Can use the bluetooth app to interact with the clock
 
 
-## Software Page Includes
-
-* Our Branches
-* Libraries To Import
-* List of Functions & Threads
-* To-Do List
-* Page Layouts
-* Bluetooth Navigation
-
 ## Hardware Page Includes
 
 * Pin Layouts
 * Pictures of Hardware
 * Pictures and Videos of Setup
+
+## Software Page Includes
+
+* Our Branches
+* Libraries To Import
+* List of Functions & Threads
+* Page Layouts
+* Bluetooth Navigation
+
 
