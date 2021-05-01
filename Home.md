@@ -22,7 +22,7 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * Speaker
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
 * breadboard
-* box
+* 3D-printed box
 
 ## Features
 
