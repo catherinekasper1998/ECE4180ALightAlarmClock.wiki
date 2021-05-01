@@ -45,7 +45,7 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | 5V (outside power) | Power |
 | GND | GND |
 
-https://github.com/catherinekasper1998/ECE4180/issues/1#issuecomment-830666229
+![](![image](https://user-images.githubusercontent.com/82473050/116790383-cbb3e680-aa81-11eb-815e-9502bd68d9ac.png))
 
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
