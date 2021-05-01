@@ -77,9 +77,9 @@ The following functions are associated with the main function's thread.
 
 > View Settings: Grace
 > * Alarm Time: XX:XX XX
-> * Snooze Time: XX:XX XX
 > * Local Time: XX:XX XX
-> * Sunrise/Sunset Time: XX:XX XX
+> * Snooze Duration: XX MIN
+> * Sunrise/Sunset Duration: XX MIN
 > * Current Mode: XXXXX
 > * CW Color: XXXX 
 > > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
@@ -91,9 +91,9 @@ The following functions are associated with the main function's thread.
 
 > Change Settings: Grace
 > * Alarm Time: XX:XX XX
-> * Snooze Time: XX:XX XX
 > * Local Time: XX:XX XX
-> * Sunrise/Sunset Time: XX:XX XX
+> * Snooze Duration: XX MIN
+> * Sunrise/Sunset Duration: XX MIN
 > * Current Mode: XXXXX
 > * CW Color: XXXX 
 > > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
