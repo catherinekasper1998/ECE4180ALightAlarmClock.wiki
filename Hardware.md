@@ -45,6 +45,8 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 | 5V (outside power) | Power |
 | GND | GND |
 
+
+
 | MBED  | RGB LED 32x16 Matrix |
 | ------------- | ------------- |
 | p5 | G1 (Green Upper Half) |
