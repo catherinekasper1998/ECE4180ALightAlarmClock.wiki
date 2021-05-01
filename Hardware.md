@@ -25,6 +25,7 @@ _Hardware Connections Diagram_
 | gnd | CTS |
 | p27 | TXO |
 | p28 | RXI |
+| gnd | gnd |
 | Vu | Vin |
 
 | MBED  | uLCD_4DGL |
