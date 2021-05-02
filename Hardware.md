@@ -6,9 +6,9 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 * Mbed
 * LED matrix/light ring
 * Power Supply (5V)
-* Bluetooth
-* LCD
-* Speaker
+* Adafruit Bluetooth LE UART (and Adafruit Bluetooth App)
+* LCD Screen (uLCD_4DGL)
+* Speaker & (optional) speaker driver
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
 * breadboard
 * 3D-printed box
