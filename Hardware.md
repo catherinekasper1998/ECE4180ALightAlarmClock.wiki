@@ -5,8 +5,8 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 ## Parts List
 * Mbed
 * LED matrix/light ring
-* Power Supply (likely 5V)
-* Bluetooth (possibly wifi)
+* Power Supply (5V)
+* Bluetooth
 * LCD
 * Speaker
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
