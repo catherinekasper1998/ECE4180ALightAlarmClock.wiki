@@ -1,6 +1,6 @@
 ## Basic Team Info
 
-Team Members: Greyson and Reed Gore, Catherine Kasper, and Trevor Rich
+Team Members: Greyson Gore, Reed Gore, Catherine Kasper, and Trevor Rich
 
 Project: Sun Rise Alarm Clock
 
