@@ -1,13 +1,14 @@
 ## Our Branches
 
 Active Branches:
-* main (Travor)
-* settingsPageActually (Grace)
-* mergeTrevorAndGraceThursday (Grace and Trevor)
+* main
 
 Old Branches:
-* TogglingOffOfSettings (Deleted)
-* settingsPages (Deleted)
+* TogglingOffOfSettings
+* settingsPages
+* settingsPageActually 
+* mergeTrevorAndGraceThursday 
+
 
 
 ## Libraries To Import
