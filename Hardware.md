@@ -103,8 +103,10 @@ _ Medium 16x32 RGB LED matrix panel - 6mm Pitch _
 ![image](https://user-images.githubusercontent.com/82473050/116791608-77146980-aa89-11eb-8c20-67665fd86530.png)
 
 ## 3-D Printed Box
-Walls
 ![image](https://user-images.githubusercontent.com/82473050/116793407-9d8bd200-aa94-11eb-8024-cb6eaa7f6d39.png)
-Top
+
+_Walls_
+
 ![image](https://user-images.githubusercontent.com/82473050/116793660-058ee800-aa96-11eb-88b2-8a3544dced72.png)
 
+_Top_
