@@ -10,7 +10,7 @@ Project Due Date: Monday, May 3rd
 
 <img src="https://user-images.githubusercontent.com/44876776/116793351-54d41900-aa94-11eb-8442-b8c562bd112a.png" width="900">
 
-Gant Schedule for Project
+_Gant Schedule for Project. Green Items are Full Team Work. Blue Items are for the Software Team (Catherine and Trevor). Yellow Items for are the Hardware Team (Greyson and Reed)._
 
 ## Project Description
 
