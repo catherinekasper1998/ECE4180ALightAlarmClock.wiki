@@ -116,7 +116,7 @@ _Medium 16x32 RGB LED matrix panel - 6mm Pitch_
 
 <img src="https://user-images.githubusercontent.com/82473050/116791019-a032fb00-aa85-11eb-8c6c-67fc41d7034d.png" width="550">
 
-
+_Connection Diagram for the 16x32 RGB matrix panel_
 
 <img src="https://user-images.githubusercontent.com/82473050/116791608-77146980-aa89-11eb-8c20-67665fd86530.png" width="450">
 
