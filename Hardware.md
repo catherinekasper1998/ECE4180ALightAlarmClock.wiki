@@ -13,7 +13,8 @@ a parts list, schematic, source code, photos, and videos. The web page should ex
 * breadboard
 * 3D-printed box
 
-![image](https://user-images.githubusercontent.com/82473050/116794801-e85e1780-aa9d-11eb-9fc4-f1bb8f0be699.png)
+<img src="https://user-images.githubusercontent.com/82473050/116794801-e85e1780-aa9d-11eb-9fc4-f1bb8f0be699.png" width="450">
+
 
 _Hardware Connections Diagram_
 
