@@ -4,8 +4,8 @@ Active Branches:
 * main
 
 Old Branches:
-* TogglingOffOfSettings
-* settingsPages
+* TogglingOffOfSettings (Deleted)
+* settingsPages (Deleted)
 * settingsPageActually 
 * mergeTrevorAndGraceThursday 
 
