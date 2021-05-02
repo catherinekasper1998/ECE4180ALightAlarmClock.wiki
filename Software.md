@@ -1,13 +1,13 @@
 ## Our Branches
 
-Active Branches:
-* main
+Current Branches:
+* main (FINAL & COMPLETE CODE)
 
 Old Branches:
 * TogglingOffOfSettings (Deleted)
 * settingsPages (Deleted)
-* settingsPageActually 
-* mergeTrevorAndGraceThursday 
+* settingsPageActually (Active but outdated)
+* mergeTrevorAndGraceThursday (Active but outdated)
 
 
 
