@@ -88,18 +88,22 @@ _Hardware Connections Diagram_
 ## Images of Hardware Set Up
 
 
+<img src="https://user-images.githubusercontent.com/44876776/116821890-e18cde80-ab49-11eb-860e-88894947f020.jpeg" width="450">
 
 _Full System Connections Image (Outside of the Box)_
 
+<img src="https://user-images.githubusercontent.com/44876776/116821924-16009a80-ab4a-11eb-99e7-e859d0d6aa28.jpeg" width="450">
 
 _Close Up of User Interface Connections_
 
+<img src="https://user-images.githubusercontent.com/44876776/116821893-e94c8300-ab49-11eb-8938-5b1ba7a87183.jpeg" width="450">
 
 _Close Up of Inside the Box's Connections_
 
 ## **LED Ring**
 
 ![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
+<img src="https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png" width="450">
 
 _NeoPixel Ring - 12 x 5050 RGB LED with Integrated Drivers_ 
 
