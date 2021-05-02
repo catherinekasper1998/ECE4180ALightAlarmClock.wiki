@@ -14,6 +14,8 @@ _Gant Schedule for Project. Green Items are Full Team Work. Blue Items are for t
 
 ## Project Description
 
+<img src="https://user-images.githubusercontent.com/44876776/116826931-8f0ceb80-ab64-11eb-8ec5-958eebb0c064.jpeg" width="900">
+
 This project is a sun rise alarm clock that slowly wakes the user up prior to a set alarm time using a RGB LED ring that mimics a sunrise. Research has shown that waking up to warm light leads to a more energized morning and easier wake up. The alarm clock also includes a Bluetooth color control wheel, custom sunrise and ssnooze duration, and a LED rainbow mode. 
 
 ## Project Components
