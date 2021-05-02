@@ -112,12 +112,15 @@ _NeoPixel Ring - 12 x 5050 RGB LED with Integrated Drivers_
 <img src="https://user-images.githubusercontent.com/82473050/116791155-6e6e6400-aa86-11eb-926a-2a55bffe2282.png" width="550">
 
 
-_ Medium 16x32 RGB LED matrix panel - 6mm Pitch _
+_Medium 16x32 RGB LED matrix panel - 6mm Pitch_
 
 <img src="https://user-images.githubusercontent.com/82473050/116791019-a032fb00-aa85-11eb-8c6c-67fc41d7034d.png" width="550">
 
 
+
 <img src="https://user-images.githubusercontent.com/82473050/116791608-77146980-aa89-11eb-8c20-67665fd86530.png" width="450">
+
+_Medium 16x32 RGB LED matrix panel connections with Mbed_
 
 ## 3-D Printed Box
 
