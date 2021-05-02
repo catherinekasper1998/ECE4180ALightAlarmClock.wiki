@@ -101,6 +101,10 @@ _Close Up of User Interface Connections_
 
 _Close Up of Inside the Box's Connections_
 
+<img src="https://user-images.githubusercontent.com/44876776/116826929-8f0ceb80-ab64-11eb-90d5-36ee00a13cde.jpeg" width="450">
+
+_Image of Final Product_
+
 ## **LED Ring**
 
 <img src="https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png" width="450">
