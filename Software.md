@@ -104,10 +104,6 @@ The following functions are associated with the main function's thread.
 > > Note: CW stands for Color Wheel and BT CW stands for BlueTooth Color Wheel (the color picker option using the BluefruitConnect App)
 > * Back
 
-> Change Settings Warning Page: SKIPPED
-> "to edit the values, select enter and use the up to increase the value, down to decrease the value, left and right to switch between hrs minutes"
-> * OKAY
-
 > Change Settings: Grace
 > * Alarm Time: XX:XX XX
 > * Local Time: XX:XX XX
