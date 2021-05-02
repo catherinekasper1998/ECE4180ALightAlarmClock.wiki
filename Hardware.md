@@ -87,6 +87,16 @@ _Hardware Connections Diagram_
 
 ## Images of Hardware Set Up
 
+
+
+_Full System Connections Image (Outside of the Box)_
+
+
+_Close Up of User Interface Connections_
+
+
+_Close Up of Inside the Box's Connections_
+
 ## **LED Ring**
 
 ![image](https://user-images.githubusercontent.com/82473050/116790420-09b10a80-aa82-11eb-8cf1-07784b059354.png)
