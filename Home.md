@@ -45,9 +45,11 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 
 ## Hardware Page Includes
 
+* Parts List
 * Pin Layouts
-* Pictures of Hardware
-* Pictures and Videos of Setup
+* Images of Hardware Set Up
+* LED Ring and LED matrix information for future project ideas
+* 3-D Printed Box Specifications
 
 ## Software Page Includes
 
@@ -55,6 +57,7 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * Libraries To Import
 * List of Functions & Threads
 * Page Layouts
+* Diagrams for Updating Values
 * Bluetooth Navigation
 
 
