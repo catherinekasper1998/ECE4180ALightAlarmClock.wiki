@@ -25,7 +25,7 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * 2 Power Supplies both 5V
 * Adafruit Bluetooth LE UART (and Adafruit Bluetooth App)
 * uLCD_4DGL Screen
-* Speaker
+* Speaker & (optional) Speaker Driver
 * 7 Pushbuttons (2 for snooze and stop, 5 for user interface)
 * A breadboard
 * 3D-printed box
