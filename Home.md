@@ -58,3 +58,18 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * Bluetooth Navigation
 
 
+## Images and Videos of Final Product:
+
+
+<img src="https://user-images.githubusercontent.com/44876776/116827020-faef5400-ab64-11eb-9a8c-db27c6f20906.jpeg" width="900">
+
+_Image with correct orientation_
+
+<img src="https://user-images.githubusercontent.com/44876776/116826929-8f0ceb80-ab64-11eb-90d5-36ee00a13cde.jpeg" width="900">
+
+_Image of the product from the back_
+
+YouTube Video of Demo: 
+
+
+YouTube Video of Presentation: 
