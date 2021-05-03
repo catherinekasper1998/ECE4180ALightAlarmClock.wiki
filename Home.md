@@ -75,4 +75,4 @@ _Image of the product from the back_
 YouTube Video of Demo: 
 
 
-YouTube Video of Presentation: 
+YouTube Video of Presentation: https://www.youtube.com/watch?v=6BQTC6vVl9k 
