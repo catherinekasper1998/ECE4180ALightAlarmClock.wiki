@@ -45,6 +45,8 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 
 ## Hardware Page Includes
 
+_On this wiki, you can find the Hardware page in a Pages section on the right-hand side of the page. You may need to scroll to the top._
+
 * Parts List
 * Pin Layouts
 * Images of Hardware Set Up
@@ -52,6 +54,8 @@ This project is a sun rise alarm clock that slowly wakes the user up prior to a 
 * 3-D Printed Box Specifications
 
 ## Software Page Includes
+
+_On this wiki, you can find the Software page in a Pages section on the right-hand side of the page. You may need to scroll to the top._
 
 * Our Branches
 * Libraries To Import
