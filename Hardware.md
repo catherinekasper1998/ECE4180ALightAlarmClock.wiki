@@ -1,3 +1,5 @@
+This page includes the pin diagrams for set up and photos of our project at the bottom for reference. Additionally, we have included the information for other LED RGB Displays that we had tested for our purposes but did not choose to use. These other LED options are great ways to build on our project. 
+
 ## Parts List
 * Mbed
 * LED matrix/light ring
