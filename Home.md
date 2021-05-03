@@ -72,7 +72,6 @@ _Image with correct orientation_
 
 _Image of the product from the back_
 
-YouTube Video of Demo: 
-
+YouTube Video of Demo: https://www.youtube.com/watch?v=Ru-sEkPgODc
 
 YouTube Video of Presentation: https://www.youtube.com/watch?v=6BQTC6vVl9k 
